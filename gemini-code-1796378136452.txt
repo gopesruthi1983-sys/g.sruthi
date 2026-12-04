@@ -1,0 +1,6 @@
+PORT=4000
+DATABASE_URL="file:./dev.db"
+# Supported providers: "mock" (works out-of-the-box without API keys), "openai", "gemini"
+LLM_PROVIDER="mock"
+LLM_API_KEY=""
+LLM_MODEL="gpt-4o-mini"
